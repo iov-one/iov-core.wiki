@@ -2,7 +2,7 @@
 
 ## How to debug Typescript and Jasmine unit test
 1) create a `launch.json` file
-2) add the following code (per each unit test file)
+2) add the following code (per each unit test file) in `configurations` array
 ```
 {
   "type": "node",
