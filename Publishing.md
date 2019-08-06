@@ -6,3 +6,11 @@ This is for maintainers of IOV-Core only.
 2. Run `git clean -xdf && yarn install && yarn build`
 3. Run `./scripts/add_nonce.sh && git add packages/ && git commit -m "Add nonce"`
 4. Run `./node_modules/.bin/lerna publish` or for pre-releases run `./node_modules/.bin/lerna publish --dist-tag next` and select a pre-release version
+
+## Remove npm tag
+
+When no current pre-release exists, the `next` tag should be deleted:
+
+```
+$ ./node_modules/.bin/lerna exec -- npm dist-tag rm "\$LERNA_PACKAGE_NAME" next
+```
