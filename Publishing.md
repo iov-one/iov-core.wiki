@@ -12,5 +12,5 @@ This is for maintainers of IOV-Core only.
 When no current pre-release exists, the `next` tag should be deleted:
 
 ```
-$ ./node_modules/.bin/lerna exec -- npm dist-tag rm "\$LERNA_PACKAGE_NAME" next
+$ ./node_modules/.bin/lerna exec --no-private -- npm dist-tag rm "\$LERNA_PACKAGE_NAME" next
 ```
